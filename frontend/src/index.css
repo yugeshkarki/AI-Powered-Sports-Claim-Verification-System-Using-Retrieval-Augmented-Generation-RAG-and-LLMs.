@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #142b4a;
+  --color-navy-dark: #0e1f36;
+  --color-navy-light: #1e3a5f;
+  --color-green-brand: #07965a;
+  --color-green-brand-dark: #067c4a;
+  --color-surface: #f5f7fb;
+  --color-ink: #14213d;
+  --color-muted: #64748b;
+  --color-line: #e2e8f0;
+  --color-verdict-true: #16a34a;
+  --color-verdict-false: #dc2626;
+  --color-verdict-uncertain: #d97706;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid var(--color-green-brand);
+    outline-offset: 2px;
+  }
+}
